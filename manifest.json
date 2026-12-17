@@ -1,0 +1,27 @@
+{
+  "name": "ガッコウダヨリ｜学校だより・学年通信の紙面レイアウト",
+  "short_name": "ガッコウダヨリ",
+  "description": "題字：たよりの名前（例：「わかば」）・学校名・号・発行日・発行者、色。ブロック：記事（見出し・本文・ひとこと絵文字）、写真（スマホの写真を小さくして入れる、説明つき、左右に本文を回りこませる）、行事予定（「5 始業式」のように1行1つ→曜日",
+  "id": "/gakkou-dayori/",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#f4f6f8",
+  "theme_color": "#0d9488",
+  "lang": "ja",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
